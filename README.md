@@ -2,9 +2,9 @@
 
 ![githubbanner](https://github.com/user-attachments/assets/733e43c0-dcf0-4cc0-864b-d8a75bb4232c)
 
-I'm Julien, a High School Senior (soon to be updated), hoping to become an astrophysicist in the future. 
+I'm Julien, a freshman at Imperial College London, with no care in the world in regards to who I'll become in the future. 
 
-To those close to me, I'm known as the "Chaotic One". I like to believe that means I have lots of ideas to contribute. 
+To those close to me, I'm known as the "Chaotic One". I like to believe that means I have a lot to offer, at (presumably) appropriate times. 
 
 >[!NOTE]
 > Some fun facts about me:
