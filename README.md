@@ -2,28 +2,17 @@
 
 ![githubbanner](https://github.com/user-attachments/assets/733e43c0-dcf0-4cc0-864b-d8a75bb4232c)
 
-I'm Julien, a sophomore at Imperial College London, with no care in the world in regards to who I'll become in the future. 
-
-To those close to me, I'm known as the "Chaotic One". I like to believe that means I have a lot to offer, at (presumably) appropriate times. 
-
->[!NOTE]
-> Some fun facts about me:
-> - I'm making my own tabletop world! To be set in the late 2100s. 
-> - I'm a total metalhead 🎸 - Royal Republic especially.
-> - I do my own astrophotography - for my gallery, you can check my [blog](https://thespacer-blog.com).
+I'm Julien, a sophomore at Imperial College London, with no care in the world in regards to who I'll become in the future. To those close to me, I'm known as the "Chaotic One". I like to believe that means I have a lot to offer, at (presumably) appropriate times. 
 
 Looking forward to working with you!
 
 # Projects: 
 
-## Personal Projects: 
-
-- [Personal Blog](https://thespacer-blog.com.) (Personalisation of Sat Naing's AstroPaper)
-- '[MindNiche](https://mindniche.org)', my physics notes vault, hosted through Obsidian Publish. Intended to be 
+TBA
 
 ## Astronomy Projects
 
-I have worked on SHAPEX projects with Dr Andreas Ritter of the HKU Laboratory for Space Research, and have prepared presentations to illustrate shortfalls with apps. 
+TBA
 
 # Contact:
 
@@ -31,7 +20,6 @@ I'm active on a slew of other platforms. If you would like to contact me, feel f
 
 - Instagram: https://www.instagram.com/cheesyminecart_astro/
 - Medium: https://medium.com/@cheesyminecart
-- Astrobin: https://www.astrobin.com/users/cheesyminecart/
 
 Thanks for stopping by! 
 
